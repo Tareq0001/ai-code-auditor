@@ -1,0 +1,4 @@
+# No external dependencies for this MVP.
+# In a real implementation:
+# openai
+# click
