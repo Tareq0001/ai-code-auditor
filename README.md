@@ -1,11 +1,26 @@
-# AI Code Auditor CLI
+# AI Code Auditor
 
-A command-line tool that acts as an intelligent pair programmer, auditing your Python code for maintainability, security, and best practices.
+![CI](https://github.com/username/ai-code-auditor/actions/workflows/ci.yml/badge.svg)
+![Python Version](https://img.shields.io/badge/python-3.8%2B-blue)
 
-## Concept
-This MVP uses Python's built-in `ast` module to analyze code structure (simulating what an AI might look for before making suggestions) and flags potential issues like long functions or missing documentation.
+A professional CLI tool to audit your Python code using AST analysis and AI suggestions.
 
-## How to run
+## Installation
+
 ```bash
-python auditor.py sample_code.py
+git clone https://github.com/username/ai-code-auditor.git
+cd ai-code-auditor
+pip install -r requirements.txt
+```
+
+## Usage
+
+Audit a single file:
+```bash
+python -m src.cli path/to/your/file.py
+```
+
+Audit a directory:
+```bash
+python -m src.cli path/to/your/directory
 ```
